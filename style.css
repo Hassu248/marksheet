@@ -1,0 +1,48 @@
+*{
+    background-color: rgb(228, 224, 217);
+}
+#b{
+    margin-top: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 70px;
+}
+.container{
+  margin-left: 60px;
+  margin-top: -70px;
+}
+.container #a{
+color: rgb(112, 109, 109);
+}
+.container1{
+    margin-top: -50px;
+    margin-left: 40px;
+    
+}
+#h{
+    text-align: left;
+}
+#c{
+    width: 250px;
+
+}
+#d{
+    width: 120px;
+    height: 120px;
+}
+.card{
+    margin-left: 1250px;
+    margin-top: 20px;
+}
+#e{
+    width: 90%;
+    text-align: center;
+    margin-left: 50px;
+}
+.container3{
+    margin-top: 60px;
+     margin-left: 60px;
+}
+/* #f{
+  text-align: center;
+} */
